@@ -9,4 +9,24 @@ Library
 - clsx
 - tw-merge
 - framer-motion
-- 
+
+Components 
+- Button
+- dropdown
+- Inputs
+- toggle button
+- Toast
+- progress bar
+- Alert
+- Tooltip
+- breadcrumps
+- pagination
+- accordians
+- code
+- Ordered List / Unordered
+- tabs
+- badges
+- Drawer
+- Rating
+- Avatar
+- Dailog box
